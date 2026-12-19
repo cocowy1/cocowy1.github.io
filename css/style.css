@@ -18,6 +18,13 @@ h2   {
      color: Brown;
 }
 
+.research-area {
+    font-size: 14pt;
+    font-weight: 600;
+    margin: 1rem 0 .25rem;
+    scroll-margin-top: 1rem;
+}
+
 img {
     max-width: 100%;
     max-height: 100%;
