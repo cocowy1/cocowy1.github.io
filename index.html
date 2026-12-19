@@ -13,6 +13,40 @@
 	  <link rel="icon" type="image/x-icon" href="images/space.png">
 	  <link rel="stylesheet" type="text/css" href="css/style.css">
   	  <link rel="stylesheet" type="text/css" href="css/fonts.css">
+  <style>
+    .bib-link {
+      background: none;
+      border: 0;
+      color: #0d6efd;
+      font: inherit;
+      margin-left: .5rem;
+      padding: 0;
+      cursor: pointer;
+    }
+    .bib-link::before { content: "❝"; margin-right: .25rem; color: #222; }
+    .bib-link:hover { text-decoration: underline; }
+    #citation {
+      width: min(44rem, 94vw);
+      margin: auto;
+      border: 0;
+      border-radius: .75rem;
+      padding: 1.25rem;
+    }
+    #citation::backdrop { background: rgb(15 23 42 / 45%); }
+    #citation form { display: flex; justify-content: space-between; align-items: center; }
+    #citation h3 { margin: 0; font-size: 1.2rem; }
+    #citation pre {
+      background: #f4f6f8;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      max-height: 56vh;
+      overflow: auto;
+      padding: 1rem;
+      margin: 1rem 0;
+      border-radius: .4rem;
+      font: 14px/1.55 monospace;
+    }
+  </style>
 </head>
 
 <body>
@@ -127,9 +161,10 @@ Yulan Guo</a> and <a href="https://longguangwang.github.io/" target="_blank">Pro
             <p class="title" style="font-size:16">TriFold: Folding Irregular 3D Gaussians into Structured Latents for 3D Scene Generation</p>
             <p class="authors" style="font-size:15"><span class="author_me">Yun Wang</span><sup>*</sup>, Chiyu Wang<sup>*</sup>, Fan Jiang<sup>*</sup>, Ziyu Zhu, Zhaoxu Sun, Guangchi Fang, Mu Xu, Dapeng Wu</p>
             <p class="venue iclr">2027</p> <br>
-            <a class="pdflink" href="https://arxiv.org/abs/2610.23050" target="_blank">Paper</a>
+            <a class="pdflink" href="https://openreview.net/forum?id=Yrf4JrVpJa" target="_blank">Paper</a>
             <a class="prjlink" href="https://fantasy-amap.github.io/TriFold/" target="_blank">Project</a>
             <a class="codelink" href="https://github.com/Fantasy-AMAP/TriFold" target="_blank">Code</a>
+            <button class="bib-link" type="button" data-bib="trifold" aria-haspopup="dialog">BibTeX</button>
           </div>
         </div>
 
@@ -167,6 +202,7 @@ Yulan Guo</a> and <a href="https://longguangwang.github.io/" target="_blank">Pro
             <p class="venue ICML">2026<span style=color:red;font-weight:bold> Poster</span></p> <br> 
             <a class="pdflink" href="https://icml.cc/virtual/2026/poster/63682" target="_blank">Paper</a>
             <a class="codelink" href="https://github.com/cocowy1/UCS-Bench" target="_blank">Code</a>
+            <button class="bib-link" type="button" data-bib="keep-it-in-mind" aria-haspopup="dialog">BibTeX</button>
           </div>
         </div>
 		
@@ -232,6 +268,7 @@ Yulan Guo</a> and <a href="https://longguangwang.github.io/" target="_blank">Pro
             <p class="venue ICCV">2025<span style=color:red;font-weight:bold> Highlight</span></p> <br>
             <a class="pdflink" href="https://arxiv.org/pdf/2507.04631" target="_blank">Paper</a>
             <a class="codelink" href="https://github.com/cocowy1/SMoE-Stereo" target="_blank">Code</a>
+            <button class="bib-link" type="button" data-bib="smoestereo" aria-haspopup="dialog">BibTeX</button>
           </div>
         </div>
 		
@@ -243,6 +280,7 @@ Yulan Guo</a> and <a href="https://longguangwang.github.io/" target="_blank">Pro
             <p class="venue TIP">2025</p> <br> 
             <a class="pdflink" href="https://ieeexplore.ieee.org/abstract/document/10890914" target="_blank">Paper</a>
             <a class="codelink" href="https://github.com/cocowy1/ADStereo" target="_blank">Code</a>
+            <button class="bib-link" type="button" data-bib="adstereo" aria-haspopup="dialog">BibTeX</button>
           </div>
         </div>
 
@@ -553,5 +591,74 @@ Yulan Guo</a> and <a href="https://longguangwang.github.io/" target="_blank">Pro
     </div>
   </div>
 
+  <dialog id="citation" aria-labelledby="citation-heading">
+    <form method="dialog">
+      <h3 id="citation-heading">BibTeX</h3>
+      <button type="submit" aria-label="Close" class="btn btn-light">&times;</button>
+    </form>
+    <pre tabindex="0"></pre>
+    <button type="button" class="btn btn-primary btn-sm" aria-live="polite">Copy BibTeX</button>
+    <a class="btn btn-outline-primary btn-sm">Download .bib</a>
+  </dialog>
+  <script type="text/plain" id="trifold">@inproceedings{wang2027trifold,
+  title     = {{TriFold}: Folding Irregular {3D} Gaussians into Structured Latents for {3D} Scene Generation},
+  author    = {Wang, Yun and Wang, Chiyu and Jiang, Fan and Zhu, Ziyu and Sun, Zhaoxu and Fang, Guangchi and Xu, Mu and Wu, Dapeng},
+  booktitle = {The Fifteenth International Conference on Learning Representations (ICLR)},
+  year      = {2027},
+  url       = {https://openreview.net/forum?id=Yrf4JrVpJa}
+}</script>
+  <script type="text/plain" id="keep-it-in-mind">@inproceedings{pmlr-v306-wang26je,
+  title     = {Keep It in Mind: User Centric Continual Spatial Intelligence Reasoning in Egocentric Video Streams},
+  author    = {Wang, Yun and Xiao, Junbin and Lyu, Han and Wang, Yifan and Zuo, Jing and Zhang, Zhanjie and Huang, Hong and Wu, Dapeng and Yao, Angela},
+  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},
+  series    = {Proceedings of Machine Learning Research},
+  volume    = {306},
+  pages     = {131373--131417},
+  publisher = {PMLR},
+  year      = {2026},
+  url       = {https://proceedings.mlr.press/v306/wang26je.html}
+}</script>
+  <script type="text/plain" id="smoestereo">@inproceedings{Wang_2025_ICCV,
+  title     = {Learning Robust Stereo Matching in the Wild with Selective Mixture-of-Experts},
+  author    = {Wang, Yun and Wang, Longguang and Zhang, Chenghao and Zhang, Yongjian and Zhang, Zhanjie and Ma, Ao and Fan, Chenyou and Lam, Tin Lun and Hu, Junjie},
+  booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)},
+  pages     = {21276--21287},
+  year      = {2025},
+  url       = {https://openaccess.thecvf.com/content/ICCV2025/html/Wang_Learning_Robust_Stereo_Matching_in_the_Wild_with_Selective_Mixture-of-Experts_ICCV_2025_paper.html}
+}</script>
+  <script type="text/plain" id="adstereo">@article{wang2025adstereo,
+  title   = {{ADStereo}: Efficient Stereo Matching With Adaptive Downsampling and Disparity Alignment},
+  author  = {Wang, Yun and Li, Kunhong and Wang, Longguang and Hu, Junjie and Wu, Dapeng Oliver and Guo, Yulan},
+  journal = {IEEE Transactions on Image Processing},
+  volume  = {34},
+  pages   = {1204--1218},
+  year    = {2025},
+  doi     = {10.1109/TIP.2025.3540282}
+}</script>
+  <script>
+    const citation = document.getElementById('citation');
+    const entry = citation.querySelector('pre');
+    const copyButton = citation.querySelector('button[type="button"]');
+    const download = citation.querySelector('a');
+    document.querySelectorAll('[data-bib]').forEach(button => {
+      button.addEventListener('click', () => {
+        const key = button.dataset.bib;
+        entry.textContent = document.getElementById(key).textContent.trim();
+        download.href = 'data:text/plain;charset=utf-8,' + encodeURIComponent(entry.textContent + '\n');
+        download.download = key + '.bib';
+        copyButton.textContent = 'Copy BibTeX';
+        citation.showModal();
+      });
+    });
+    copyButton.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(entry.textContent);
+        copyButton.textContent = 'Copied!';
+      } catch {
+        window.getSelection().selectAllChildren(entry);
+        copyButton.textContent = 'Selected — copy manually';
+      }
+    });
+  </script>
 </body>
 </html>
